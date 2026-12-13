@@ -91,4 +91,4 @@ com o total dos 12 meses.
 
 ## Autor
 
-[Seu nome] – [Seu RA / turma]
+Valéria de M. Fernandes Carvalho – 228657/Análise e Desenvolvimento de Sisitems
